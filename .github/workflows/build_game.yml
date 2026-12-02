@@ -55,6 +55,7 @@ jobs:
           cp ./licenses/* ./linux-x64
           rm ./linux-x64/game.rmmzproject
           bash ./.github/workflows/cull.sh ./linux-x64
+          echo -e "\nPIXI.settings.SCALE_MODE = 0" >> ./linux-x64/js/rmmz_core.js
       - name: Upload Artifact
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         uses: actions/upload-artifact@v7
