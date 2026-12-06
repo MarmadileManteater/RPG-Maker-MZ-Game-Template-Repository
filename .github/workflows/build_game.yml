@@ -25,6 +25,7 @@ jobs:
           mv ./win-x64/nw.exe ./win-x64/Game.exe
           rm ./win-x64/game.rmmzproject
           bash ./.github/workflows/cull.sh ./win-x64
+          sed -i "s/Utils.isNwjs()/true/g" ./win-x64/js/rmmz_core.js
       - name: Upload Artifact
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         uses: actions/upload-artifact@v7
@@ -56,6 +57,7 @@ jobs:
           rm ./linux-x64/game.rmmzproject
           bash ./.github/workflows/cull.sh ./linux-x64
           echo -e "\nPIXI.settings.SCALE_MODE = 0" >> ./linux-x64/js/rmmz_core.js
+          sed -i "s/Utils.isNwjs()/true/g" ./linux-x64/js/rmmz_core.js
       - name: Upload Artifact
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         uses: actions/upload-artifact@v7
@@ -82,6 +84,7 @@ jobs:
           cp ./licenses/* ./web
           rm ./web/game.rmmzproject
           bash ./.github/workflows/cull.sh ./web
+          sed -i "s/Utils.isNwjs()/true/g" ./web/js/rmmz_core.js
       - name: Upload Artifact
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         uses: actions/upload-artifact@v7
