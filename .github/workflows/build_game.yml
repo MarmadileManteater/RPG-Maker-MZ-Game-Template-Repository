@@ -14,6 +14,14 @@ jobs:
         run: 
           |
           bash ./.github/workflows/get_json_environment_variables.sh ./package.json
+      - name: Lint
+        run:
+          |
+          node ./.github/workflows/lint.mjs
+      - name: Minify
+        run:
+          |
+          node ./.github/workflows/lint.mjs --minify
       - name: Download nw.js
         run: |
           bash ./.github/workflows/fetch_nwjs.sh win-x64
@@ -45,6 +53,14 @@ jobs:
         run: 
           |
           bash ./.github/workflows/get_json_environment_variables.sh ./package.json
+      - name: Lint
+        run:
+          |
+          node ./.github/workflows/lint.mjs
+      - name: Minify
+        run:
+          |
+          node ./.github/workflows/lint.mjs --minify
       - name: Download nw.js
         run: |
           bash ./.github/workflows/fetch_nwjs.sh linux-x64
@@ -77,6 +93,14 @@ jobs:
         run: 
           |
           bash ./.github/workflows/get_json_environment_variables.sh ./package.json
+      - name: Lint
+        run:
+          |
+          node ./.github/workflows/lint.mjs
+      - name: Minify
+        run:
+          |
+          node ./.github/workflows/lint.mjs --minify
       - name: Build
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         run: |
