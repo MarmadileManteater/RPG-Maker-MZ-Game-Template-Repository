@@ -33,6 +33,10 @@ const projectJson = JSON.parse(projectString).export
 
 const projectPath = projectJson.project_path
 
+if (projectPath == "") {
+    process.exit(0)
+}
+
 const dataPath = join(projectPath, './data')
 
 const dataFiles = (await readdir(dataPath))
