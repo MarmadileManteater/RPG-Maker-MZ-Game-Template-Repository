@@ -23,9 +23,9 @@ function format(fileString) {
     return JSON.stringify(JSON.parse(fileString), null, 2)
 }
 
-const projectString = (await readFile('./project.json')).toString()
+const projectString = (await readFile('./package.json')).toString()
 
-const projectJson = JSON.parse(projectString)
+const projectJson = JSON.parse(projectString).export
 
 const projectPath = projectJson.project_path
 
