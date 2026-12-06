@@ -1,0 +1,11 @@
+#!/bin/bash
+
+lint_status=$(node ./.github/workflows/lint.mjs --no-ansi)
+
+if [ "$lint_status" != "" ]
+then
+
+	echo -e "$lint_status"
+	exit 1
+
+fi
