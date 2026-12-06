@@ -12,7 +12,7 @@
   "export": {
       "project_path": "Project2",
       "itch_user": "marmadilemanteater",
-      "itch_project_stub": "text-project",
+      "itch_project_stub": "test-project",
       "channel_prefix": "",
       "enable_build": 1,
       "enable_publish": 1
