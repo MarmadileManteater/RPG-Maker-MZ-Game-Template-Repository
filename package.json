@@ -4,13 +4,12 @@
   "scripts": {
     "lint": "node ./.github/workflows/lint.mjs"
   },
-  "packageManager": "pnpm@10.33.0",
   "export": {
-      "project_path": "Project2",
-      "itch_user": "marmadilemanteater",
-      "itch_project_stub": "test-project",
+      "project_path": "",
+      "itch_user": "",
+      "itch_project_stub": "",
       "channel_prefix": "",
-      "enable_build": 1,
-      "enable_publish": 1
+      "enable_build": 0,
+      "enable_publish": 0
   }
 }
