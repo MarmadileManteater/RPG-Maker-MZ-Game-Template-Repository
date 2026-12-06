@@ -1,0 +1,20 @@
+{
+  "name": "rpg_maker_game",
+  "version": "1.0",
+  "description": "",
+  "scripts": {
+    "lint": "node ./.github/workflows/lint.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.33.0",
+  "export": {
+      "project_path": "Project2",
+      "itch_user": "marmadilemanteater",
+      "itch_project_stub": "text-project",
+      "channel_prefix": "",
+      "enable_build": 1,
+      "enable_publish": 1
+  }
+}

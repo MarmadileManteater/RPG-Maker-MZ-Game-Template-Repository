@@ -5,6 +5,10 @@ const jsonString = (await readFile(process.argv[2])).toString()
 
 const json = JSON.parse(jsonString)
 
-for (let key in json) {
-  console.log(`${key.toUpperCase()}=${json[key]}`)
+const exportJson = json.export
+exportJson.export_name = json.name
+exportJson.version = json.version
+
+for (let key in exportJson) {
+  console.log(`${key.toUpperCase()}=${exportJson[key]}`)
 }

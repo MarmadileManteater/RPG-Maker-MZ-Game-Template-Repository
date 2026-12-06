@@ -13,7 +13,7 @@ jobs:
       - name: Set environment variables
         run: 
           |
-          bash ./.github/workflows/get_json_environment_variables.sh ./project.json
+          bash ./.github/workflows/get_json_environment_variables.sh ./package.json
       - name: Download nw.js
         run: |
           bash ./.github/workflows/fetch_nwjs.sh win-x64
@@ -44,7 +44,7 @@ jobs:
       - name: Set environment variables
         run: 
           |
-          bash ./.github/workflows/get_json_environment_variables.sh ./project.json
+          bash ./.github/workflows/get_json_environment_variables.sh ./package.json
       - name: Download nw.js
         run: |
           bash ./.github/workflows/fetch_nwjs.sh linux-x64
@@ -76,7 +76,7 @@ jobs:
       - name: Set environment variables
         run: 
           |
-          bash ./.github/workflows/get_json_environment_variables.sh ./project.json
+          bash ./.github/workflows/get_json_environment_variables.sh ./package.json
       - name: Build
         if: env.PROJECT_PATH != '' && env.ENABLE_BUILD == 1
         run: |
@@ -104,7 +104,7 @@ jobs:
       - name: Set environment variables
         run: 
           |
-          bash ./.github/workflows/get_json_environment_variables.sh ./project.json
+          bash ./.github/workflows/get_json_environment_variables.sh ./package.json
       - name: Download all workflow run artifacts
         uses: actions/download-artifact@v6
       - name: Download Butler
